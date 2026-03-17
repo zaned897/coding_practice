@@ -1,0 +1,805 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "when_utc": "20250813-223009",
+  "dns_servers": [
+    "8.8.8.8",
+    "9.9.9.9",
+    "1.1.1.1"
+  ],
+  "results": [
+    {
+      "domain": "es.ultimate-guitar.com",
+      "resolve": {
+        "by_server": [
+          {
+            "server": "8.8.8.8",
+            "rc": 0,
+            "out": "Servidor:  dns.google\nAddress:  8.8.8.8\n\nNombre:  es.ultimate-guitar.com\nAddresses:  104.18.29.17\n\t  104.18.28.17\n\n",
+            "err": "Respuesta no autoritativa:\n\n",
+            "ips_v4": [
+              "104.18.28.17",
+              "104.18.29.17",
+              "8.8.8.8"
+            ],
+            "ips_v6": []
+          },
+          {
+            "server": "9.9.9.9",
+            "rc": 0,
+            "out": "Servidor:  dns9.quad9.net\nAddress:  9.9.9.9\n\nNombre:  es.ultimate-guitar.com\nAddresses:  104.18.29.17\n\t  104.18.28.17\n\n",
+            "err": "Respuesta no autoritativa:\n\n",
+            "ips_v4": [
+              "104.18.28.17",
+              "104.18.29.17",
+              "9.9.9.9"
+            ],
+            "ips_v6": []
+          },
+          {
+            "server": "1.1.1.1",
+            "rc": 124,
+            "out": "",
+            "err": "TIMEOUT",
+            "ips_v4": [],
+            "ips_v6": []
+          }
+        ],
+        "ips_v4": [
+          "104.18.28.17",
+          "104.18.29.17",
+          "8.8.8.8",
+          "9.9.9.9"
+        ],
+        "ips_v6": [],
+        "provenance": {
+          "104.18.28.17": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ],
+          "104.18.29.17": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ],
+          "8.8.8.8": [
+            "8.8.8.8"
+          ],
+          "9.9.9.9": [
+            "9.9.9.9"
+          ]
+        }
+      },
+      "probes": {
+        "8.8.8.8": {
+          "ip": "8.8.8.8",
+          "ping": {
+            "cmd": "ping 8.8.8.8 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 8.8.8.8 con 32 bytes de datos:\nRespuesta desde 8.8.8.8: bytes=32 tiempo=23ms TTL=110\nRespuesta desde 8.8.8.8: bytes=32 tiempo=22ms TTL=110\n\nEstad\u00a1sticas de ping para 8.8.8.8:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 22ms, M\u00a0ximo = 23ms, Media = 22ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 24.0
+          },
+          "http80": {
+            "target": "8.8.8.8",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "8.8.8.8",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 302 Found",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 8.8.8.8",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 8.8.8.8 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     2 ms     2 ms     2 ms  172.19.192.1 \n  3     2 ms     3 ms     3 ms  10.11.124.250 \n  4     2 ms     2 ms     2 ms  10.0.81.163 \n  5     *        *        *     Tiempo de espera agotado para esta solicitud.\n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     3 ms     3 ms     2 ms  200.66.15.105 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9    22 ms    21 ms    21 ms  10.3.36.118 \n 10    22 ms    21 ms    21 ms  10.3.9.24 \n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    22 ms    21 ms    21 ms  10.3.26.141 \n 14    22 ms    23 ms    22 ms  142.250.175.166 \n 15    21 ms    21 ms    22 ms  142.251.250.99 \n 16    23 ms    23 ms    23 ms  192.178.81.5 \n 17    22 ms    23 ms    22 ms  8.8.8.8 ",
+            "err": ""
+          }
+        },
+        "9.9.9.9": {
+          "ip": "9.9.9.9",
+          "ping": {
+            "cmd": "ping 9.9.9.9 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 9.9.9.9 con 32 bytes de datos:\nRespuesta desde 9.9.9.9: bytes=32 tiempo=26ms TTL=48\nRespuesta desde 9.9.9.9: bytes=32 tiempo=25ms TTL=48\n\nEstad\u00a1sticas de ping para 9.9.9.9:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 25ms, M\u00a0ximo = 26ms, Media = 25ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 25.9
+          },
+          "http80": {
+            "target": "9.9.9.9",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "9.9.9.9",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 404 File Not Found",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 9.9.9.9",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 9.9.9.9 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     2 ms     2 ms     2 ms  172.19.192.1 \n  3     3 ms     3 ms     2 ms  10.11.124.250 \n  4     3 ms     2 ms     2 ms  10.0.81.163 \n  5     2 ms     *        *     10.1.81.73 \n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     3 ms     3 ms     2 ms  189.194.89.5 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    17 ms    16 ms    17 ms  10.3.2.38 \n 14    16 ms    17 ms    25 ms  177.230.216.13 \n 15    16 ms    16 ms    17 ms  200.25.51.103 \n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        },
+        "104.18.29.17": {
+          "ip": "104.18.29.17",
+          "ping": {
+            "cmd": "ping 104.18.29.17 -n 2 -w 2000",
+            "rc": 1,
+            "loss_pct": 100,
+            "out": "\nHaciendo ping a 104.18.29.17 con 32 bytes de datos:\nTiempo de espera agotado para esta solicitud.\nTiempo de espera agotado para esta solicitud.\n\nEstad\u00a1sticas de ping para 104.18.29.17:\n    Paquetes: enviados = 2, recibidos = 0, perdidos = 2\n    (100% perdidos),\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "http80": {
+            "target": "104.18.29.17",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "104.18.29.17",
+            "tls": null,
+            "alpn": null,
+            "status": null,
+            "error": "timed out"
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 104.18.29.17",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 104.18.29.17 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2    10 ms     2 ms     1 ms  172.19.192.1 \n  3     2 ms     2 ms     2 ms  10.11.124.250 \n  4     3 ms     3 ms     3 ms  10.0.81.163 \n  5     *        *        *     Tiempo de espera agotado para esta solicitud.\n  6     4 ms     4 ms     3 ms  10.1.81.224 \n  7     *        *        *     Tiempo de espera agotado para esta solicitud.\n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13     *        *        *     Tiempo de espera agotado para esta solicitud.\n 14     *        *        *     Tiempo de espera agotado para esta solicitud.\n 15     *        *        *     Tiempo de espera agotado para esta solicitud.\n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        },
+        "104.18.28.17": {
+          "ip": "104.18.28.17",
+          "ping": {
+            "cmd": "ping 104.18.28.17 -n 2 -w 2000",
+            "rc": 1,
+            "loss_pct": 100,
+            "out": "\nHaciendo ping a 104.18.28.17 con 32 bytes de datos:\nTiempo de espera agotado para esta solicitud.\nTiempo de espera agotado para esta solicitud.\n\nEstad\u00a1sticas de ping para 104.18.28.17:\n    Paquetes: enviados = 2, recibidos = 0, perdidos = 2\n    (100% perdidos),\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "http80": {
+            "target": "104.18.28.17",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "104.18.28.17",
+            "tls": null,
+            "alpn": null,
+            "status": null,
+            "error": "timed out"
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 104.18.28.17",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 104.18.28.17 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2    10 ms     2 ms     1 ms  172.19.192.1 \n  3     2 ms     2 ms     2 ms  10.11.124.250 \n  4     3 ms     3 ms     2 ms  10.0.81.163 \n  5     3 ms     *        2 ms  10.1.81.73 \n  6     4 ms     3 ms     3 ms  10.1.81.224 \n  7     *        *        *     Tiempo de espera agotado para esta solicitud.\n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13     *        *        *     Tiempo de espera agotado para esta solicitud.\n 14     *        *        *     Tiempo de espera agotado para esta solicitud.\n 15     *        *        *     Tiempo de espera agotado para esta solicitud.\n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        }
+      }
+    },
+    {
+      "domain": "cloudflare.com",
+      "resolve": {
+        "by_server": [
+          {
+            "server": "8.8.8.8",
+            "rc": 0,
+            "out": "Servidor:  dns.google\nAddress:  8.8.8.8\n\nNombre:  cloudflare.com\nAddresses:  2606:4700::6810:84e5\n\t  2606:4700::6810:85e5\n\t  104.16.133.229\n\t  104.16.132.229\n\n",
+            "err": "Respuesta no autoritativa:\n\n",
+            "ips_v4": [
+              "104.16.132.229",
+              "104.16.133.229",
+              "8.8.8.8"
+            ],
+            "ips_v6": [
+              "2606:4700::6810:84e5",
+              "2606:4700::6810:85e5"
+            ]
+          },
+          {
+            "server": "9.9.9.9",
+            "rc": 0,
+            "out": "Servidor:  dns9.quad9.net\nAddress:  9.9.9.9\n\nNombre:  cloudflare.com\nAddresses:  2606:4700::6810:84e5\n\t  2606:4700::6810:85e5\n\t  104.16.133.229\n\t  104.16.132.229\n\n",
+            "err": "Respuesta no autoritativa:\n\n",
+            "ips_v4": [
+              "104.16.132.229",
+              "104.16.133.229",
+              "9.9.9.9"
+            ],
+            "ips_v6": [
+              "2606:4700::6810:84e5",
+              "2606:4700::6810:85e5"
+            ]
+          },
+          {
+            "server": "1.1.1.1",
+            "rc": 124,
+            "out": "",
+            "err": "TIMEOUT",
+            "ips_v4": [],
+            "ips_v6": []
+          }
+        ],
+        "ips_v4": [
+          "104.16.132.229",
+          "104.16.133.229",
+          "8.8.8.8",
+          "9.9.9.9"
+        ],
+        "ips_v6": [
+          "2606:4700::6810:84e5",
+          "2606:4700::6810:85e5"
+        ],
+        "provenance": {
+          "104.16.132.229": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ],
+          "104.16.133.229": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ],
+          "8.8.8.8": [
+            "8.8.8.8"
+          ],
+          "2606:4700::6810:84e5": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ],
+          "2606:4700::6810:85e5": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ],
+          "9.9.9.9": [
+            "9.9.9.9"
+          ]
+        }
+      },
+      "probes": {
+        "2606:4700::6810:85e5": {
+          "ip": "2606:4700::6810:85e5",
+          "ping": {
+            "cmd": "ping 2606:4700::6810:85e5 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 2606:4700::6810:85e5 con 32 bytes de datos:\nRespuesta desde 2606:4700::6810:85e5: tiempo=44ms \nRespuesta desde 2606:4700::6810:85e5: tiempo=45ms \n\nEstad\u00a1sticas de ping para 2606:4700::6810:85e5:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 44ms, M\u00a0ximo = 45ms, Media = 44ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": true,
+            "ms": 42.8
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 44.9
+          },
+          "http80": {
+            "target": "2606:4700::6810:85e5",
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "https443": {
+            "target": "2606:4700::6810:85e5",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 2606:4700::6810:85e5",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 2606:4700::6810:85e5 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  2806:264:1380:4::126f \n  2     2 ms     2 ms     2 ms  2806:264:1100::25 \n  3    20 ms    20 ms    21 ms  2604:d600:0:39::2 \n  4    43 ms    47 ms     *     2604:d600:0:39::1 \n  5    43 ms    43 ms    43 ms  2604:d600:ff0c:100::1 \n  6    61 ms    63 ms    50 ms  2400:cb00:15:200::40 \n  7    44 ms    45 ms    44 ms  2400:cb00:559:3:: \n  8    44 ms    43 ms    44 ms  2606:4700::6810:85e5 \n\nTraza completa.",
+            "err": ""
+          }
+        },
+        "2606:4700::6810:84e5": {
+          "ip": "2606:4700::6810:84e5",
+          "ping": {
+            "cmd": "ping 2606:4700::6810:84e5 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 2606:4700::6810:84e5 con 32 bytes de datos:\nRespuesta desde 2606:4700::6810:84e5: tiempo=44ms \nRespuesta desde 2606:4700::6810:84e5: tiempo=44ms \n\nEstad\u00a1sticas de ping para 2606:4700::6810:84e5:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 44ms, M\u00a0ximo = 44ms, Media = 44ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": true,
+            "ms": 47.0
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 44.5
+          },
+          "http80": {
+            "target": "2606:4700::6810:84e5",
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "https443": {
+            "target": "2606:4700::6810:84e5",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 2606:4700::6810:84e5",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 2606:4700::6810:84e5 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  2806:264:1380:4::126f \n  2    11 ms     9 ms    10 ms  2806:264:1100::25 \n  3     *        *        *     Tiempo de espera agotado para esta solicitud.\n  4    43 ms    43 ms    43 ms  2604:d600:0:39::1 \n  5    44 ms    44 ms    44 ms  2604:d600:ff0c:100::1 \n  6     *        *        *     Tiempo de espera agotado para esta solicitud.\n  7    45 ms    45 ms    45 ms  2400:cb00:724:3:: \n  8    43 ms    44 ms    44 ms  2606:4700::6810:84e5 \n\nTraza completa.",
+            "err": ""
+          }
+        },
+        "8.8.8.8": {
+          "ip": "8.8.8.8",
+          "ping": {
+            "cmd": "ping 8.8.8.8 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 8.8.8.8 con 32 bytes de datos:\nRespuesta desde 8.8.8.8: bytes=32 tiempo=22ms TTL=110\nRespuesta desde 8.8.8.8: bytes=32 tiempo=23ms TTL=110\n\nEstad\u00a1sticas de ping para 8.8.8.8:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 22ms, M\u00a0ximo = 23ms, Media = 22ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 26.2
+          },
+          "http80": {
+            "target": "8.8.8.8",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "8.8.8.8",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 302 Found",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 8.8.8.8",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 8.8.8.8 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     2 ms     2 ms     2 ms  172.19.192.1 \n  3     2 ms     2 ms     2 ms  10.11.124.250 \n  4     3 ms     3 ms     2 ms  10.0.81.163 \n  5     2 ms     *        *     10.1.81.73 \n  6     3 ms     3 ms     2 ms  10.1.81.224 \n  7     4 ms     4 ms     3 ms  200.66.15.105 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9    21 ms    21 ms    21 ms  10.3.36.118 \n 10    21 ms    21 ms    21 ms  10.3.9.24 \n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    21 ms    21 ms    21 ms  10.3.26.141 \n 14    23 ms    22 ms    22 ms  142.250.175.166 \n 15    20 ms    21 ms    21 ms  142.251.250.99 \n 16    23 ms    23 ms    23 ms  192.178.81.5 \n 17    22 ms    22 ms    22 ms  8.8.8.8 ",
+            "err": ""
+          }
+        },
+        "9.9.9.9": {
+          "ip": "9.9.9.9",
+          "ping": {
+            "cmd": "ping 9.9.9.9 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 9.9.9.9 con 32 bytes de datos:\nRespuesta desde 9.9.9.9: bytes=32 tiempo=25ms TTL=48\nRespuesta desde 9.9.9.9: bytes=32 tiempo=26ms TTL=48\n\nEstad\u00a1sticas de ping para 9.9.9.9:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 25ms, M\u00a0ximo = 26ms, Media = 25ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 26.1
+          },
+          "http80": {
+            "target": "9.9.9.9",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "9.9.9.9",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 404 File Not Found",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 9.9.9.9",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 9.9.9.9 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     2 ms     2 ms     2 ms  172.19.192.1 \n  3     2 ms     2 ms     2 ms  10.11.124.250 \n  4     2 ms     3 ms     2 ms  10.0.81.163 \n  5     *        2 ms     *     10.1.81.73 \n  6     4 ms     2 ms     2 ms  10.1.81.224 \n  7     4 ms     3 ms     3 ms  189.194.89.5 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    17 ms    17 ms    16 ms  10.3.2.38 \n 14    16 ms    16 ms    16 ms  177.230.216.13 \n 15    24 ms    17 ms    16 ms  200.25.51.103 \n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        },
+        "104.16.132.229": {
+          "ip": "104.16.132.229",
+          "ping": {
+            "cmd": "ping 104.16.132.229 -n 2 -w 2000",
+            "rc": 1,
+            "loss_pct": 100,
+            "out": "\nHaciendo ping a 104.16.132.229 con 32 bytes de datos:\nTiempo de espera agotado para esta solicitud.\nTiempo de espera agotado para esta solicitud.\n\nEstad\u00a1sticas de ping para 104.16.132.229:\n    Paquetes: enviados = 2, recibidos = 0, perdidos = 2\n    (100% perdidos),\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "http80": {
+            "target": "104.16.132.229",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "104.16.132.229",
+            "tls": null,
+            "alpn": null,
+            "status": null,
+            "error": "timed out"
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 104.16.132.229",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 104.16.132.229 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     5 ms     3 ms     2 ms  172.19.192.1 \n  3     2 ms     2 ms     1 ms  10.11.124.250 \n  4     2 ms     2 ms     2 ms  10.0.81.163 \n  5     2 ms     *        *     10.1.81.73 \n  6     3 ms     2 ms     3 ms  10.1.81.224 \n  7     *        *        *     Tiempo de espera agotado para esta solicitud.\n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13     *        *        *     Tiempo de espera agotado para esta solicitud.\n 14     *        *        *     Tiempo de espera agotado para esta solicitud.\n 15     *        *        *     Tiempo de espera agotado para esta solicitud.\n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        },
+        "104.16.133.229": {
+          "ip": "104.16.133.229",
+          "ping": {
+            "cmd": "ping 104.16.133.229 -n 2 -w 2000",
+            "rc": 1,
+            "loss_pct": 100,
+            "out": "\nHaciendo ping a 104.16.133.229 con 32 bytes de datos:\nTiempo de espera agotado para esta solicitud.\nTiempo de espera agotado para esta solicitud.\n\nEstad\u00a1sticas de ping para 104.16.133.229:\n    Paquetes: enviados = 2, recibidos = 0, perdidos = 2\n    (100% perdidos),\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "http80": {
+            "target": "104.16.133.229",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "104.16.133.229",
+            "tls": null,
+            "alpn": null,
+            "status": null,
+            "error": "timed out"
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 104.16.133.229",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 104.16.133.229 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     5 ms     3 ms     2 ms  172.19.192.1 \n  3     2 ms     2 ms     2 ms  10.11.124.250 \n  4     2 ms     2 ms     1 ms  10.0.81.163 \n  5     *        *        2 ms  10.1.81.73 \n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     *        *        *     Tiempo de espera agotado para esta solicitud.\n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13     *        *        *     Tiempo de espera agotado para esta solicitud.\n 14     *        *        *     Tiempo de espera agotado para esta solicitud.\n 15     *        *        *     Tiempo de espera agotado para esta solicitud.\n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        }
+      }
+    },
+    {
+      "domain": "google.com",
+      "resolve": {
+        "by_server": [
+          {
+            "server": "8.8.8.8",
+            "rc": 0,
+            "out": "Servidor:  dns.google\nAddress:  8.8.8.8\n\nNombre:  google.com\nAddresses:  2607:f8b0:4012:829::200e\n\t  192.178.57.14\n\n",
+            "err": "Respuesta no autoritativa:\n\n",
+            "ips_v4": [
+              "192.178.57.14",
+              "8.8.8.8"
+            ],
+            "ips_v6": [
+              "2607:f8b0:4012:829::200e"
+            ]
+          },
+          {
+            "server": "9.9.9.9",
+            "rc": 0,
+            "out": "Servidor:  dns9.quad9.net\nAddress:  9.9.9.9\n\nNombre:  google.com\nAddresses:  2607:f8b0:4012:823::200e\n\t  192.178.56.78\n\n",
+            "err": "Respuesta no autoritativa:\n\n",
+            "ips_v4": [
+              "192.178.56.78",
+              "9.9.9.9"
+            ],
+            "ips_v6": [
+              "2607:f8b0:4012:823::200e"
+            ]
+          },
+          {
+            "server": "1.1.1.1",
+            "rc": 124,
+            "out": "",
+            "err": "TIMEOUT",
+            "ips_v4": [],
+            "ips_v6": []
+          }
+        ],
+        "ips_v4": [
+          "192.178.56.78",
+          "192.178.57.14",
+          "8.8.8.8",
+          "9.9.9.9"
+        ],
+        "ips_v6": [
+          "2607:f8b0:4012:823::200e",
+          "2607:f8b0:4012:829::200e"
+        ],
+        "provenance": {
+          "192.178.57.14": [
+            "8.8.8.8"
+          ],
+          "8.8.8.8": [
+            "8.8.8.8"
+          ],
+          "2607:f8b0:4012:829::200e": [
+            "8.8.8.8"
+          ],
+          "192.178.56.78": [
+            "9.9.9.9"
+          ],
+          "9.9.9.9": [
+            "9.9.9.9"
+          ],
+          "2607:f8b0:4012:823::200e": [
+            "9.9.9.9"
+          ]
+        }
+      },
+      "probes": {
+        "2607:f8b0:4012:829::200e": {
+          "ip": "2607:f8b0:4012:829::200e",
+          "ping": {
+            "cmd": "ping 2607:f8b0:4012:829::200e -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 2607:f8b0:4012:829::200e con 32 bytes de datos:\nRespuesta desde 2607:f8b0:4012:829::200e: tiempo=19ms \nRespuesta desde 2607:f8b0:4012:829::200e: tiempo=19ms \n\nEstad\u00a1sticas de ping para 2607:f8b0:4012:829::200e:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 19ms, M\u00a0ximo = 19ms, Media = 19ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": true,
+            "ms": 19.7
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 23.2
+          },
+          "http80": {
+            "target": "2607:f8b0:4012:829::200e",
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "https443": {
+            "target": "2607:f8b0:4012:829::200e",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 2607:f8b0:4012:829::200e",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 2607:f8b0:4012:829::200e sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  2806:264:1380:4::126f \n  2     2 ms     2 ms     1 ms  2806:264:1100::25 \n  3    20 ms    19 ms    20 ms  2607:f8b0:85a1:200::1 \n  4    20 ms    20 ms    20 ms  2607:f8b0:85a1:200::1 \n  5    20 ms    20 ms    20 ms  2607:f8b0:4012:829::200e \n\nTraza completa.",
+            "err": ""
+          }
+        },
+        "2607:f8b0:4012:823::200e": {
+          "ip": "2607:f8b0:4012:823::200e",
+          "ping": {
+            "cmd": "ping 2607:f8b0:4012:823::200e -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 2607:f8b0:4012:823::200e con 32 bytes de datos:\nRespuesta desde 2607:f8b0:4012:823::200e: tiempo=20ms \nRespuesta desde 2607:f8b0:4012:823::200e: tiempo=20ms \n\nEstad\u00a1sticas de ping para 2607:f8b0:4012:823::200e:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 20ms, M\u00a0ximo = 20ms, Media = 20ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": true,
+            "ms": 20.2
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 19.7
+          },
+          "http80": {
+            "target": "2607:f8b0:4012:823::200e",
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "https443": {
+            "target": "2607:f8b0:4012:823::200e",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 2607:f8b0:4012:823::200e",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 2607:f8b0:4012:823::200e sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  2806:264:1380:4::126f \n  2     2 ms     2 ms     1 ms  2806:264:1100::25 \n  3    21 ms    21 ms    21 ms  2607:f8b0:85a1:180::1 \n  4    21 ms    21 ms    21 ms  2607:f8b0:85a1:180::1 \n  5    21 ms    20 ms     *     2001:4860:0:1::75bc \n  6    20 ms    20 ms    19 ms  2001:4860:0:1::75b9 \n  7    20 ms    20 ms    19 ms  2607:f8b0:4012:823::200e \n\nTraza completa.",
+            "err": ""
+          }
+        },
+        "192.178.56.78": {
+          "ip": "192.178.56.78",
+          "ping": {
+            "cmd": "ping 192.178.56.78 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 192.178.56.78 con 32 bytes de datos:\nRespuesta desde 192.178.56.78: bytes=32 tiempo=22ms TTL=110\nRespuesta desde 192.178.56.78: bytes=32 tiempo=21ms TTL=110\n\nEstad\u00a1sticas de ping para 192.178.56.78:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 21ms, M\u00a0ximo = 22ms, Media = 21ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": true,
+            "ms": 22.4
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 20.0
+          },
+          "http80": {
+            "target": "192.178.56.78",
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "https443": {
+            "target": "192.178.56.78",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 192.178.56.78",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 192.178.56.78 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     2 ms     2 ms     2 ms  172.19.192.1 \n  3     2 ms     1 ms     1 ms  10.11.124.250 \n  4     2 ms     2 ms     2 ms  10.0.81.163 \n  5     3 ms     *        2 ms  10.1.81.73 \n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     2 ms     3 ms     3 ms  200.66.15.105 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9    22 ms    21 ms    21 ms  10.3.26.159 \n 10    21 ms    21 ms    20 ms  10.3.9.24 \n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    21 ms    20 ms    20 ms  10.3.26.141 \n 14    26 ms    22 ms    22 ms  142.250.175.166 \n 15    22 ms    21 ms    20 ms  142.251.250.99 \n 16    21 ms    22 ms    21 ms  192.178.80.185 \n 17    21 ms    21 ms    21 ms  192.178.56.78 ",
+            "err": ""
+          }
+        },
+        "192.178.57.14": {
+          "ip": "192.178.57.14",
+          "ping": {
+            "cmd": "ping 192.178.57.14 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 192.178.57.14 con 32 bytes de datos:\nRespuesta desde 192.178.57.14: bytes=32 tiempo=23ms TTL=110\nRespuesta desde 192.178.57.14: bytes=32 tiempo=25ms TTL=110\n\nEstad\u00a1sticas de ping para 192.178.57.14:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 23ms, M\u00a0ximo = 25ms, Media = 24ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": true,
+            "ms": 21.9
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 20.8
+          },
+          "http80": {
+            "target": "192.178.57.14",
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "https443": {
+            "target": "192.178.57.14",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 301 Moved Permanently",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 192.178.57.14",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 192.178.57.14 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     2 ms     2 ms     2 ms  172.19.192.1 \n  3     2 ms     1 ms     1 ms  10.11.124.250 \n  4     2 ms     2 ms     2 ms  10.0.81.163 \n  5     *        *        *     Tiempo de espera agotado para esta solicitud.\n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     3 ms     3 ms     3 ms  200.66.15.105 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9    22 ms    21 ms    21 ms  10.3.36.118 \n 10    22 ms    21 ms    21 ms  10.3.9.24 \n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    23 ms    26 ms    21 ms  10.3.26.141 \n 14    23 ms    23 ms    34 ms  142.250.175.166 \n 15    21 ms    21 ms    21 ms  142.251.250.99 \n 16    23 ms    23 ms    23 ms  192.178.80.211 \n 17    24 ms    23 ms    23 ms  192.178.57.14 ",
+            "err": ""
+          }
+        },
+        "8.8.8.8": {
+          "ip": "8.8.8.8",
+          "ping": {
+            "cmd": "ping 8.8.8.8 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 8.8.8.8 con 32 bytes de datos:\nRespuesta desde 8.8.8.8: bytes=32 tiempo=23ms TTL=110\nRespuesta desde 8.8.8.8: bytes=32 tiempo=23ms TTL=110\n\nEstad\u00a1sticas de ping para 8.8.8.8:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 23ms, M\u00a0ximo = 23ms, Media = 23ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 45.4
+          },
+          "http80": {
+            "target": "8.8.8.8",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "8.8.8.8",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 302 Found",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 8.8.8.8",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 8.8.8.8 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     3 ms     2 ms     2 ms  172.19.192.1 \n  3     3 ms     2 ms     4 ms  10.11.124.250 \n  4     2 ms     2 ms     2 ms  10.0.81.163 \n  5     *        2 ms     *     10.1.81.73 \n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     3 ms     2 ms     2 ms  200.66.15.105 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9    22 ms    22 ms    21 ms  10.3.36.118 \n 10    21 ms    21 ms    21 ms  10.3.9.24 \n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    22 ms    21 ms    21 ms  10.3.26.141 \n 14    22 ms    23 ms    22 ms  142.250.175.166 \n 15    20 ms    21 ms    21 ms  142.251.250.99 \n 16    23 ms    23 ms    23 ms  192.178.81.5 \n 17    23 ms    22 ms    22 ms  8.8.8.8 ",
+            "err": ""
+          }
+        },
+        "9.9.9.9": {
+          "ip": "9.9.9.9",
+          "ping": {
+            "cmd": "ping 9.9.9.9 -n 2 -w 2000",
+            "rc": 0,
+            "loss_pct": 0,
+            "out": "\nHaciendo ping a 9.9.9.9 con 32 bytes de datos:\nRespuesta desde 9.9.9.9: bytes=32 tiempo=25ms TTL=48\nRespuesta desde 9.9.9.9: bytes=32 tiempo=25ms TTL=48\n\nEstad\u00a1sticas de ping para 9.9.9.9:\n    Paquetes: enviados = 2, recibidos = 2, perdidos = 0\n    (0% perdidos),\nTiempos aproximados de ida y vuelta en milisegundos:\n    M\u00a1nimo = 25ms, M\u00a0ximo = 25ms, Media = 25ms\n",
+            "err": ""
+          },
+          "tcp80": {
+            "ok": false,
+            "error": "timed out"
+          },
+          "tcp443": {
+            "ok": true,
+            "ms": 45.8
+          },
+          "http80": {
+            "target": "9.9.9.9",
+            "status": null,
+            "error": "timed out"
+          },
+          "https443": {
+            "target": "9.9.9.9",
+            "tls": "TLSv1.3",
+            "alpn": null,
+            "status": "HTTP/1.1 404 File Not Found",
+            "error": null
+          },
+          "traceroute": {
+            "cmd": "tracert -d /w 500 -h 20 9.9.9.9",
+            "rc": 0,
+            "out_first_lines": "\nTraza a 9.9.9.9 sobre caminos de 20 saltos como m\u00a0ximo.\n\n  1    <1 ms    <1 ms    <1 ms  192.168.100.1 \n  2     3 ms     1 ms     2 ms  172.19.192.1 \n  3     2 ms     2 ms     2 ms  10.11.124.250 \n  4     2 ms     2 ms     2 ms  10.0.81.163 \n  5     2 ms     *        *     10.1.81.73 \n  6     3 ms     3 ms     3 ms  10.1.81.224 \n  7     3 ms     3 ms     2 ms  189.194.89.5 \n  8     *        *        *     Tiempo de espera agotado para esta solicitud.\n  9     *        *        *     Tiempo de espera agotado para esta solicitud.\n 10     *        *        *     Tiempo de espera agotado para esta solicitud.\n 11     *        *        *     Tiempo de espera agotado para esta solicitud.\n 12     *        *        *     Tiempo de espera agotado para esta solicitud.\n 13    17 ms    16 ms    17 ms  10.3.2.38 \n 14    60 ms    16 ms    16 ms  177.230.216.13 \n 15    17 ms    35 ms    37 ms  200.25.51.103 \n 16     *        *        *     Tiempo de espera agotado para esta solicitud.\n 17     *        *        *     Tiempo de espera agotado para esta solicitud.",
+            "err": ""
+          }
+        }
+      }
+    }
+  ]
+}
